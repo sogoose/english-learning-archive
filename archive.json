@@ -178,6 +178,113 @@
             "spelling",
             "mechanics"
           ]
+        },
+        {
+          "id": "01-07",
+          "session": "03",
+          "score": 80,
+          "prompt": "나는 내 생각을 논리적인 주장으로 정리하는 데 종종 어려움을 겪는다.",
+          "original": "Sometimes I struggle to organize my insights to coherent argument.",
+          "corrected": "Sometimes I struggle to organize my insights into a coherent argument.",
+          "advanced": "I often find it difficult to articulate my thoughts in a coherent manner.",
+          "feedback": "struggle to는 정확. organize A into B, a coherent argument. insights도 가능하나 일반적인 생각은 thoughts. sometimes보다 often이 '종종'에 조금 더 가깝다.",
+          "tags": [
+            "preposition",
+            "articles",
+            "word choice"
+          ]
+        },
+        {
+          "id": "01-08",
+          "session": "03",
+          "score": 52,
+          "prompt": "우리가 직면한 문제들의 근본적인 원인은 아직 명확하지 않다.",
+          "original": "the inhernt cause that we face is still translucent",
+          "corrected": "The underlying causes of the problems we face are still unclear.",
+          "advanced": "The root causes of the challenges we face remain unclear.",
+          "feedback": "underlying causes는 근본 원인; inherent는 내재된. translucent는 반투명한. we face는 problems를 수식한다. 단수 cause is 자체는 문법적으로 가능하며 교정문의 복수 causes에는 are를 쓴다.",
+          "tags": [
+            "spelling",
+            "word choice",
+            "relative clauses",
+            "collocation",
+            "mechanics"
+          ]
+        },
+        {
+          "id": "01-09",
+          "session": "03",
+          "score": 87,
+          "prompt": "우리는 그 결정이 가져올 장기적인 영향을 간과하지 말았어야 했다.",
+          "original": "we should not have overlooked the long-term implication which derive from the decision.",
+          "corrected": "We should not have overlooked the long-term implications of the decision.",
+          "advanced": "We should have given greater consideration to the long-term implications of our decision.",
+          "feedback": "should not have overlooked 정확: 이전 조동사 오류 개선. 단수 implication에는 derives, 복수 implications에는 derive. implications of가 간결하고 자연스럽다.",
+          "tags": [
+            "agreement",
+            "collocation",
+            "mechanics"
+          ]
+        },
+        {
+          "id": "01-10",
+          "session": "03",
+          "score": 62,
+          "prompt": "재정적 제약이 우리의 창의성을 제한해서는 안 된다.",
+          "original": "정직하게 가면 the financial consraint should not let us constraint our creativities.\nor Our creativites is above from the financial constraint",
+          "corrected": "Financial constraints should not limit our creativity.",
+          "advanced": "We should not allow financial limitations to stifle our creativity.",
+          "feedback": "constraint는 명사, constrain은 동사. creativity는 일반적인 창의성을 뜻할 때 불가산. let + 목적어 + 동사원형. 무생물 주어가 자연스럽다. 대안: We should not let financial constraints limit our creativity. above from은 이 의미를 전달하지 못한다. 두 시도는 한 문제로 채점.",
+          "tags": [
+            "spelling",
+            "word form",
+            "countability",
+            "collocation",
+            "preposition",
+            "agreement",
+            "mechanics"
+          ]
+        },
+        {
+          "id": "01-11",
+          "session": "03",
+          "score": 90,
+          "prompt": "기술 발전이 반드시 더 나은 사회로 이어지는 것은 아니다.",
+          "original": "Techinical advance does not always lead to a better society.",
+          "corrected": "Technological advances do not necessarily lead to a better society.",
+          "advanced": "Technological progress does not necessarily translate into social progress.",
+          "feedback": "does not always lead to는 문법적으로 가능하며 의미도 가깝다. 반드시 ~인 것은 아니다 = not necessarily. 일반적인 기술 발전은 technological progress/advances. techinical 철자 오류.",
+          "tags": [
+            "spelling",
+            "word choice"
+          ]
+        },
+        {
+          "id": "01-12",
+          "session": "03",
+          "score": 90,
+          "prompt": "이 접근법은 개념적으로 설득력 있지만, 실제로 실현 가능한지는 여전히 불확실하다.",
+          "original": "this approach conceptually makes sense, but the feasibility is hard to assess.",
+          "corrected": "This approach makes sense conceptually, but its feasibility remains uncertain.",
+          "advanced": "While conceptually compelling, the approach remains of uncertain practical feasibility.",
+          "feedback": "원문은 대체로 문법적으로 가능하고 feasibility 품사 변형도 정확. hard to assess는 평가하기 어렵다, remains uncertain은 여전히 불확실하다. 개념적으로 설득력 있다는 conceptually compelling이 더 직접적이다.",
+          "tags": [
+            "word choice",
+            "mechanics"
+          ]
+        },
+        {
+          "id": "01-13",
+          "session": "03",
+          "score": 87,
+          "prompt": "개인의 자유와 사회적 책임을 조화시키는 것은 쉽지 않다.",
+          "original": "Reconciling individual freedom and social responsibility is hard to realize.",
+          "corrected": "Reconciling individual freedom and social responsibility is difficult.",
+          "advanced": "Striking a balance between individual freedom and social responsibility is no easy task.",
+          "feedback": "동명사 주어 + is 정확. reconcile A and B도 가능하고 reconcile A with B도 자연스럽다. is hard to realize는 여기서 불필요하고 부자연스러우므로 is difficult 또는 is challenging으로 마무리.",
+          "tags": [
+            "collocation"
+          ]
         }
       ],
       "errors": [
@@ -312,6 +419,204 @@
           "prompt": "Correct the spelling: enviorment",
           "answer": "environment",
           "status": "review"
+        },
+        {
+          "id": "e01-13",
+          "category": "preposition",
+          "original": "organize my insights to",
+          "corrected": "organize my thoughts into",
+          "rule": "organize A into B: A를 B 형태로 정리하다.",
+          "writingId": "01-07",
+          "prompt": "Organize these ideas ___ a coherent framework.",
+          "answer": "into",
+          "status": "review"
+        },
+        {
+          "id": "e01-14",
+          "category": "articles",
+          "original": "to coherent argument",
+          "corrected": "into a coherent argument",
+          "rule": "단수 가산명사 argument 앞에는 관사 등 한정사가 필요하다.",
+          "writingId": "01-07",
+          "prompt": "She presented ___ coherent argument. (article)",
+          "answer": "a",
+          "status": "review"
+        },
+        {
+          "id": "e01-15",
+          "category": "spelling",
+          "original": "inhernt",
+          "corrected": "inherent",
+          "rule": "inherent: 내재된. underlying: 근본적인.",
+          "writingId": "01-08",
+          "prompt": "Correct the spelling: inhernt",
+          "answer": "inherent",
+          "status": "review"
+        },
+        {
+          "id": "e01-16",
+          "category": "word choice",
+          "original": "inherent cause",
+          "corrected": "underlying cause",
+          "rule": "underlying causes: 근본 원인. inherent risks: 내재된 위험.",
+          "writingId": "01-08",
+          "prompt": "The ___ causes remain unclear. (underlying / inherent)",
+          "answer": "underlying",
+          "status": "review"
+        },
+        {
+          "id": "e01-17",
+          "category": "relative clauses",
+          "original": "cause that we face",
+          "corrected": "causes of the problems we face",
+          "rule": "직면하는 대상은 problems. 관계절을 수식하는 명사 뒤에 놓는다.",
+          "writingId": "01-08",
+          "prompt": "Complete: the underlying causes of the problems we ___. (직면하다)",
+          "answer": "face",
+          "status": "review"
+        },
+        {
+          "id": "e01-18",
+          "category": "word choice",
+          "original": "translucent",
+          "corrected": "unclear",
+          "rule": "translucent는 빛을 일부 통과시키는 반투명한 상태. 명확하지 않은 원인은 unclear.",
+          "writingId": "01-08",
+          "prompt": "The causes remain ___. (unclear / translucent)",
+          "answer": "unclear",
+          "status": "review"
+        },
+        {
+          "id": "e01-19",
+          "category": "agreement",
+          "original": "implication which derive",
+          "corrected": "implications which derive / implication which derives",
+          "rule": "관계절의 동사는 선행사의 수에 일치해야 한다.",
+          "writingId": "01-09",
+          "prompt": "An implication that ___ from this decision. (derive)",
+          "answer": "derives",
+          "status": "review"
+        },
+        {
+          "id": "e01-20",
+          "category": "collocation",
+          "original": "long-term implication which derive from",
+          "corrected": "long-term implications of",
+          "rule": "결정의 장기적 파급 효과는 long-term implications of the decision이 간결하다.",
+          "writingId": "01-09",
+          "prompt": "Consider the long-term implications ___ the decision.",
+          "answer": "of",
+          "status": "review"
+        },
+        {
+          "id": "e01-21",
+          "category": "spelling",
+          "original": "consraint",
+          "corrected": "constraint",
+          "rule": "constraint 철자: c-o-n-s-t-r-a-i-n-t.",
+          "writingId": "01-10",
+          "prompt": "Correct the spelling: consraint",
+          "answer": "constraint",
+          "status": "review"
+        },
+        {
+          "id": "e01-22",
+          "category": "word form",
+          "original": "constraint our creativities",
+          "corrected": "constrain our creativity",
+          "rule": "constraint 명사 / constrain 동사.",
+          "writingId": "01-10",
+          "prompt": "Financial constraints should not ___ creativity. (constraint / constrain)",
+          "answer": "constrain",
+          "status": "review"
+        },
+        {
+          "id": "e01-23",
+          "category": "countability",
+          "original": "creativities",
+          "corrected": "creativity",
+          "rule": "일반적인 창의성은 불가산명사 creativity.",
+          "writingId": "01-10",
+          "prompt": "We should encourage ___. (creativity / creativities)",
+          "answer": "creativity",
+          "status": "review"
+        },
+        {
+          "id": "e01-24",
+          "category": "collocation",
+          "original": "should not let us constraint our creativities",
+          "corrected": "should not let financial constraints limit our creativity",
+          "rule": "let + 목적어 + 동사원형. 문맥에 맞는 목적어와 동사를 고른다.",
+          "writingId": "01-10",
+          "prompt": "We should not let financial constraints ___ our creativity. (limit)",
+          "answer": "limit",
+          "status": "review"
+        },
+        {
+          "id": "e01-25",
+          "category": "preposition",
+          "original": "is above from the financial constraint",
+          "corrected": "should not be limited by financial constraints",
+          "rule": "above from은 이 문맥에서 부자연스럽고 의미도 달라진다.",
+          "writingId": "01-10",
+          "prompt": "Our creativity should not be limited ___ financial constraints.",
+          "answer": "by",
+          "status": "review"
+        },
+        {
+          "id": "e01-26",
+          "category": "agreement",
+          "original": "Our creativites is",
+          "corrected": "Our creativity is",
+          "rule": "creativity는 단수 불가산명사. 복수 명사를 주어로 쓴다면 are가 필요하다.",
+          "writingId": "01-10",
+          "prompt": "Our creativity ___ essential. (is / are)",
+          "answer": "is",
+          "status": "review"
+        },
+        {
+          "id": "e01-27",
+          "category": "spelling",
+          "original": "Techinical",
+          "corrected": "Technical",
+          "rule": "technical / technological 철자 구분.",
+          "writingId": "01-11",
+          "prompt": "Correct the spelling: techinical",
+          "answer": "technical",
+          "status": "review"
+        },
+        {
+          "id": "e01-28",
+          "category": "word choice",
+          "original": "Technical advance",
+          "corrected": "Technological progress",
+          "rule": "일반적인 기술 발전은 technological progress; 기술상의 특정 발전은 a technical advance도 가능하다.",
+          "writingId": "01-11",
+          "prompt": "___ progress does not necessarily improve society. (technological / technically)",
+          "answer": "technological",
+          "status": "review"
+        },
+        {
+          "id": "e01-29",
+          "category": "word choice",
+          "original": "the feasibility is hard to assess",
+          "corrected": "its feasibility remains uncertain",
+          "rule": "원문도 문법적으로 가능하지만 평가가 어렵다와 실현 가능성이 불확실하다는 의미 차이가 있다.",
+          "writingId": "01-12",
+          "prompt": "Its feasibility remains ___. (불확실한; uncertain / certainly)",
+          "answer": "uncertain",
+          "status": "review"
+        },
+        {
+          "id": "e01-30",
+          "category": "collocation",
+          "original": "Reconciling ... is hard to realize",
+          "corrected": "Reconciling ... is difficult",
+          "rule": "동명사 주어가 이미 행동을 나타내므로 is difficult로 끝내도 충분하다.",
+          "writingId": "01-13",
+          "prompt": "Reconciling freedom and responsibility is ___. (difficult / hardly)",
+          "answer": "difficult",
+          "status": "review"
         }
       ],
       "quizzes": [
@@ -372,7 +677,14 @@
         "이 프로젝트는 서로 상충하는 두 가지 요구를 조화시키고자 한다.",
         "이 프로젝트는 기술적으로 실현 가능하지만, 재정적 제약을 간과해서는 안 된다.",
         "이러한 갈등의 근본적인 원인은 경제적 불평등에서 비롯된다.",
-        "우리는 환경 보존과 도시 개발 사이에서 균형점을 찾아야 한다."
+        "우리는 환경 보존과 도시 개발 사이에서 균형점을 찾아야 한다.",
+        "나는 내 생각을 논리적인 주장으로 정리하는 데 종종 어려움을 겪는다.",
+        "우리가 직면한 문제들의 근본적인 원인은 아직 명확하지 않다.",
+        "우리는 그 결정이 가져올 장기적인 영향을 간과하지 말았어야 했다.",
+        "재정적 제약이 우리의 창의성을 제한해서는 안 된다.",
+        "기술 발전이 반드시 더 나은 사회로 이어지는 것은 아니다.",
+        "이 접근법은 개념적으로 설득력 있지만, 실제로 실현 가능한지는 여전히 불확실하다.",
+        "개인의 자유와 사회적 책임을 조화시키는 것은 쉽지 않다."
       ],
       "sessions": [
         {
@@ -382,6 +694,10 @@
         {
           "id": "02",
           "score": 81
+        },
+        {
+          "id": "03",
+          "score": 78
         }
       ],
       "recall": {
@@ -391,7 +707,32 @@
           "reconcile"
         ]
       },
-      "note": "Scores are informal coaching assessments. Recall is self-reported. Quiz results are not available."
+      "note": "Scores are informal coaching assessments; session 03 is the rounded mean of seven items. Flashcard latest saved self-reported recall: 11/12. Quiz and browser retest results are not available.",
+      "learningNotes": [
+        {
+          "session": "03",
+          "improved": [
+            "should not have + past participle used correctly",
+            "financial correctly chosen",
+            "feasible → feasibility correctly used",
+            "gerund subject + singular is correctly used in Q7"
+          ],
+          "repeated": [
+            "articles with singular countable nouns",
+            "subject–verb agreement in relative clauses",
+            "spelling constraint",
+            "prepositions and collocation"
+          ],
+          "new": [
+            "constraint vs constrain",
+            "creativity uncountable",
+            "underlying vs inherent",
+            "unclear vs translucent",
+            "relative clause attachment",
+            "not necessarily vs not always"
+          ]
+        }
+      ]
     }
   ]
 }
