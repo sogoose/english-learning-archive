@@ -64,6 +64,33 @@ nav button[aria-pressed=true]{background:transparent;border-color:var(--accent);
 @media(max-width:900px){.calendar{grid-template-columns:repeat(15,minmax(0,1fr))}}
 @media(max-width:750px){header,main,footer{padding:17px 20px}.layout{grid-template-columns:1fr;gap:22px}.side{border-left:0;border-top:1px solid var(--line);padding:20px 0 0}.calendar{grid-template-columns:repeat(10,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,1fr);gap:11px}.stat strong{font-size:21px}nav{gap:17px;margin-bottom:20px}nav button{font-size:14px}.english{font-size:17px}.detail-line{grid-template-columns:52px minmax(0,1fr);gap:9px}.toolbar input{flex-basis:100%}}
 @media print{body{background:#fff}header,main,footer{padding:0}nav,.toolbar,.calendar,.side,.no-print,button,input,.stats,.foot{display:none!important}.layout{display:block}.entry{break-inside:avoid}h1{font-size:24px}.english{font-size:14pt}}
+
+/* Reading-first refinement: keep English sentences prominent and labels quiet. */
+:root{--accent:#21834c;--soft:#edf8ef;--line:#e4eee6;--err:#a54c43;--muted:#68776d}
+body{background:#fff}
+.english{font-size:24px;line-height:1.55;font-weight:400;letter-spacing:0}
+.entry .original{color:var(--err);font-weight:400}
+.entry .corrected{color:var(--accent);font-weight:600}
+.entry .english:not(.original):not(.corrected){color:#29332c}
+.detail-line{grid-template-columns:66px minmax(0,1fr);gap:12px;margin:12px 0;align-items:baseline}
+.detail-line .label{color:#819e85;font-size:12px;font-weight:400;letter-spacing:-.02em}
+.detail-line.no-label{margin:16px 0 0}
+.entry .feedback,.feedback{color:#25804a;font-size:14px;line-height:1.85}
+.entry{padding:24px 0 27px}
+.entry>p:not(.feedback):not(.english){font-size:15px;margin-bottom:16px}
+.entry>.meta{color:#829488;font-weight:400}
+.calendar{gap:5px;margin:5px 0 20px}
+.calendar button{border-radius:50%;background:#f3f8f3;border:1px solid transparent;color:#708d76;font-size:13px;font-weight:500;transition:background .15s,transform .15s,border-color .15s}
+.calendar button:disabled{background:#f5f7f5;color:#9daaa0;opacity:1}
+.calendar button.has{background:#e2f5e5;color:#237c43;border-color:#c3e6ca}
+.calendar button:not(:disabled):hover{background:#d7f0dd;transform:translateY(-2px);border-color:#a6d7b4}
+.calendar button[aria-pressed=true],.calendar button[aria-pressed=true]:hover{background:#48a96a;border-color:#48a96a;color:#fff;font-weight:600;box-shadow:0 2px 6px #32975324}
+.stat strong{color:var(--accent)}
+.side h3{color:#267f46}
+.bar{height:4px;background:#edf5ee;border-radius:4px;overflow:hidden}
+.bar i{background:#78bd85;border-radius:4px}
+@media(max-width:750px){.english{font-size:21px;line-height:1.55}.detail-line{grid-template-columns:54px minmax(0,1fr);gap:10px}.detail-line .label{font-size:11px}.calendar{gap:6px}.entry .feedback,.feedback{font-size:14px}}
+@media print{.english{font-size:15pt}.detail-line .label{color:#607b65}.entry .feedback{color:#25804a}}
 </style></head>
 <body><header><div class="headline"><h1>영어 학습노트</h1><span class="period">2026.11.29 — 12.28</span></div><div id="stats" class="stats"></div></header>
 <main><div id="calendar" class="calendar"></div><nav id="nav" aria-label="학습 메뉴"></nav><div class="layout"><section><div class="row"><div><div id="dayMeta" class="meta"></div><h2 id="heading"></h2></div></div><div id="toolbar" class="toolbar no-print"></div><div id="content" aria-live="polite">학습 기록을 불러오는 중…</div></section><aside class="side" id="side"></aside></div></main><footer class="foot"><span>영어 학습노트 · 공개 저장소</span></footer>
@@ -81,10 +108,10 @@ function dateLabel(n){return 'DAY '+String(n).padStart(2,'0')}
 function entry(parent,label){let e=E('article',null,'entry');add(e,E('div',label,'meta'));parent.append(e);return e}
 function line(parent,label,value,cls){if(!value)return;let r=E('div',null,'detail-line'+(label?'':' no-label'));if(label)r.append(E('span',label,'label'));r.append(E('p',value,cls));parent.append(r)}
 function drawStats(){let s=$('stats');s.replaceChildren(stat('학습일',archive.days.length+' / 30'),stat('영작',all('writing').length),stat('오답·표현',all('errors').length),stat('단어',all('vocabulary').length));}
-function calendar(){let c=$('calendar');c.replaceChildren();for(let i=1;i<=30;i++){let b=button(String(i).padStart(2,'0'),()=>{day=i;query='';filter='all';render()});b.disabled=!archive.days.some(d=>d.day===i);if(!b.disabled)b.className='has';b.setAttribute('aria-pressed',String(day===i));c.append(b)}}
+function calendar(){let c=$('calendar');c.replaceChildren();for(let i=1;i<=30;i++){let b=button(String(i).padStart(2,'0'),()=>{day=i;query='';filter='all';render()});b.disabled=!archive.days.some(d=>d.day===i);b.setAttribute('aria-label','Day '+i+(b.disabled?' · 학습 자료 없음':' · 학습 기록 열기'));if(!b.disabled)b.className='has';b.setAttribute('aria-pressed',String(day===i));c.append(b)}}
 function navigation(){let n=$('nav');n.replaceChildren();Object.entries(tabs).forEach(([k,v])=>{let b=button(v,()=>{tab=k;query='';filter='all';render()});b.setAttribute('aria-pressed',String(k===tab));n.append(b)})}
 function toolbar(){let t=$('toolbar');t.replaceChildren();let input=E('input');input.type='search';input.placeholder='단어, 문장 검색';input.value=query;input.setAttribute('aria-label','학습 기록 검색');input.oninput=()=>{query=input.value;show()};t.append(input);if(tab==='errors'||tab==='review'){let sel=E('select');sel.setAttribute('aria-label','오답 유형');['all',...new Set(all('errors').map(x=>x.category))].forEach(v=>{let o=E('option',v==='all'?'전체 유형':category(v));o.value=v;sel.append(o)});sel.value=filter;sel.onchange=()=>{filter=sel.value;show()};t.append(sel)}t.append(button('PDF · 인쇄',()=>window.print()),button('Word',exportWord))}
-function exportWord(){let c=$('content').cloneNode(true);c.querySelectorAll('button,input,select').forEach(e=>e.remove());let h=E('h1',$('heading').textContent);let b=new Blob(['<!doctype html><html><head><meta charset="utf-8"><title>English archive</title><style>body{font:12pt Pretendard,Malgun Gothic,Arial,sans-serif;background:#fff;color:#242824}p{margin:8pt 0}article{border-top:1px solid #e4e9e5;padding:12pt 0}.english{font:13pt Source Sans 3,Arial,sans-serif}.label{font-size:9pt;color:#626b65}.original{color:#934e48}.corrected{color:#35634d;font-weight:bold}</style></head><body>',h.outerHTML,c.outerHTML,'</body></html>'],{type:'application/msword;charset=utf-8'});let url=URL.createObjectURL(b),a=E('a');a.href=url;a.download='english-'+tab+'-day'+day+'.doc';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+function exportWord(){let c=$('content').cloneNode(true);c.querySelectorAll('button,input,select').forEach(e=>e.remove());let h=E('h1',$('heading').textContent);let b=new Blob(['<!doctype html><html><head><meta charset="utf-8"><title>English archive</title><style>body{font:12pt Pretendard,Malgun Gothic,Arial,sans-serif;background:#fff;color:#242824}p{margin:8pt 0}article{border-top:1px solid #e4e9e5;padding:12pt 0}.english{font:15pt Source Sans 3,Arial,sans-serif}.label{font-size:9pt;color:#819e85}.original{color:#a54c43}.corrected{color:#21834c;font-weight:bold}.feedback{color:#25804a}</style></head><body>',h.outerHTML,c.outerHTML,'</body></html>'],{type:'application/msword;charset=utf-8'});let url=URL.createObjectURL(b),a=E('a');a.href=url;a.download='english-'+tab+'-day'+day+'.doc';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
 function side(){let s=$('side');s.replaceChildren(E('h3','오답 유형'));let counts={};all('errors').forEach(x=>counts[x.category]=(counts[x.category]||0)+1);let max=Math.max(1,...Object.values(counts));Object.entries(counts).sort((a,b)=>b[1]-a[1]).forEach(([k,v])=>{let r=E('div',null,'row');add(r,E('span',category(k)),E('span',String(v),'meta'));let bar=E('div',null,'bar'),i=E('i');i.style.width=v/max*100+'%';bar.append(i);add(s,r,bar)});add(s,E('h3','영작 점수'));archive.days.forEach(d=>(d.sessions||[]).forEach(x=>s.append(E('p',dateLabel(d.day)+' / '+x.id+' — '+x.score+'/100'))));add(s,E('p','점수는 학습용 평가이며, 복습 결과는 이 브라우저에 저장돼요.','feedback'))}
 function show(){let d=archive.days.find(x=>x.day===day)||archive.days[0],p=$('content');p.replaceChildren();let items=[];
 if(tab==='writing'){heading('영작 첨삭',dateLabel(d.day)+' · '+d.title);items=(d.writing||[]).filter(match);items.forEach(x=>{let e=entry(p,x.id+' · '+x.score+'/100');add(e,E('p',x.prompt));line(e,'원문',x.original,'original english');line(e,'교정',x.corrected,'corrected english');line(e,'다른 표현',x.advanced,'english');line(e,'',x.feedback,'feedback')})}
