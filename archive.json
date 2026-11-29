@@ -1,0 +1,397 @@
+{
+  "version": 1,
+  "days": [
+    {
+      "day": 1,
+      "date": "2026-11-29",
+      "title": "Analysis & Reasoning",
+      "vocabulary": [
+        {
+          "word": "underlying",
+          "pos": "adj.",
+          "meaning": "근본적인, 기저의",
+          "collocation": "underlying causes",
+          "example": "We need to understand the underlying causes rather than simply address the symptoms."
+        },
+        {
+          "word": "substantial",
+          "pos": "adj.",
+          "meaning": "상당한, 실질적인",
+          "collocation": "substantial evidence",
+          "example": "The proposal requires a substantial amount of public investment."
+        },
+        {
+          "word": "inherent",
+          "pos": "adj.",
+          "meaning": "내재된, 본질적인",
+          "collocation": "inherent limitations",
+          "example": "Every construction method has its inherent limitations."
+        },
+        {
+          "word": "arbitrary",
+          "pos": "adj.",
+          "meaning": "자의적인",
+          "collocation": "arbitrary decisions",
+          "example": "The boundary was established in a seemingly arbitrary manner."
+        },
+        {
+          "word": "coherent",
+          "pos": "adj.",
+          "meaning": "일관성 있고 논리적인",
+          "collocation": "coherent argument",
+          "example": "The individual elements form a coherent spatial system."
+        },
+        {
+          "word": "feasible",
+          "pos": "adj.",
+          "meaning": "실현 가능한",
+          "collocation": "technically feasible",
+          "example": "The idea is conceptually compelling but not economically feasible."
+        },
+        {
+          "word": "constrain",
+          "pos": "v.",
+          "meaning": "제약하다",
+          "collocation": "constrain development",
+          "example": "Existing regulations constrain the development of alternative housing models."
+        },
+        {
+          "word": "derive",
+          "pos": "v.",
+          "meaning": "도출하다, 유래하다",
+          "collocation": "derive from",
+          "example": "The design principles are derived from traditional construction techniques."
+        },
+        {
+          "word": "reconcile",
+          "pos": "v.",
+          "meaning": "조화시키다",
+          "collocation": "reconcile conflicting needs",
+          "example": "The project seeks to reconcile ecological preservation with human occupation."
+        },
+        {
+          "word": "overlook",
+          "pos": "v.",
+          "meaning": "간과하다",
+          "collocation": "overlook a crucial factor",
+          "example": "We often overlook the social consequences of technological progress."
+        },
+        {
+          "word": "implication",
+          "pos": "n.",
+          "meaning": "함의, 파급 효과",
+          "collocation": "broader implications",
+          "example": "This approach has broader implications beyond the immediate context."
+        },
+        {
+          "word": "account for",
+          "pos": "phr.",
+          "meaning": "설명하다, 고려하다, 비중을 차지하다",
+          "collocation": "account for differences",
+          "example": "The model fails to account for variations in environmental conditions."
+        }
+      ],
+      "writing": [
+        {
+          "id": "01-01",
+          "session": "01",
+          "score": 85,
+          "prompt": "우리는 이 문제의 근본적인 원인을 이해해야 한다.",
+          "original": "We should understand the underlying reason of this problem.",
+          "corrected": "We should understand the underlying cause of this problem.",
+          "advanced": "It is essential to understand the factors underlying this problem.",
+          "feedback": "reason은 보통 for와 결합. 문제를 발생시킨 원인에는 cause of가 자연스럽다. underlying reason 자체는 틀린 표현이 아니다.",
+          "tags": [
+            "collocation",
+            "preposition"
+          ]
+        },
+        {
+          "id": "01-02",
+          "session": "01",
+          "score": 75,
+          "prompt": "기술적으로 실현 가능하지만 경제적인 한계가 있다.",
+          "original": "It's technically feasible, but there's economical limitation.",
+          "corrected": "It's technically feasible, but there are economic limitations.",
+          "advanced": "Although technically feasible, the proposal faces economic constraints.",
+          "feedback": "economic은 경제와 관련된, economical은 절약형. limitation은 여기서 가산명사이므로 단수 관사 또는 복수형 필요.",
+          "tags": [
+            "word choice",
+            "articles"
+          ]
+        },
+        {
+          "id": "01-03",
+          "session": "01",
+          "score": 98,
+          "prompt": "이 프로젝트는 서로 상충하는 두 가지 요구를 조화시키고자 한다.",
+          "original": "the project aims to reconcile two conflicting needs",
+          "corrected": "The project aims to reconcile two conflicting needs.",
+          "advanced": "The project seeks to reconcile competing demands.",
+          "feedback": "표현과 문법은 정확하다. 문장 첫 대문자와 마침표만 보완.",
+          "tags": [
+            "mechanics"
+          ]
+        },
+        {
+          "id": "01-04",
+          "session": "02",
+          "score": 78,
+          "prompt": "이 프로젝트는 기술적으로 실현 가능하지만, 재정적 제약을 간과해서는 안 된다.",
+          "original": "the project is technically feasible but we should've not overlook economic constriants.",
+          "corrected": "The project is technically feasible, but we should not overlook financial constraints.",
+          "advanced": "Despite its technical feasibility, the project's financial constraints should not be overlooked.",
+          "feedback": "should not + 동사원형. 과거 후회라면 should not have + 과거분사. 재정적은 financial이 더 정확하고 constraints 철자에 유의.",
+          "tags": [
+            "modals",
+            "word choice",
+            "spelling",
+            "mechanics"
+          ]
+        },
+        {
+          "id": "01-05",
+          "session": "02",
+          "score": 73,
+          "prompt": "이러한 갈등의 근본적인 원인은 경제적 불평등에서 비롯된다.",
+          "original": "these underlying causes of the conflict was derived from economic inequality.",
+          "corrected": "The underlying causes of such conflicts derive from economic inequality.",
+          "advanced": "Such conflicts are fundamentally rooted in economic inequality.",
+          "feedback": "이러한 갈등은 such conflicts. 주어 causes는 복수이며 현재의 일반적 사실을 표현한다. derive from 또는 stem from이 자연스럽다.",
+          "tags": [
+            "agreement",
+            "tense",
+            "collocation"
+          ]
+        },
+        {
+          "id": "01-06",
+          "session": "02",
+          "score": 92,
+          "prompt": "우리는 환경 보존과 도시 개발 사이에서 균형점을 찾아야 한다.",
+          "original": "we should seek to strike a balance between enviorment conservation and urban development.",
+          "corrected": "We should seek to strike a balance between environmental conservation and urban development.",
+          "advanced": "We must reconcile the competing demands of environmental conservation and urban development.",
+          "feedback": "environment 철자와 형용사 environmental. strike a balance between A and B는 정확하게 활용했다.",
+          "tags": [
+            "word form",
+            "spelling",
+            "mechanics"
+          ]
+        }
+      ],
+      "errors": [
+        {
+          "id": "e01-01",
+          "category": "preposition",
+          "original": "reason of",
+          "corrected": "reason for / cause of",
+          "rule": "reason for a decision; cause of a problem",
+          "writingId": "01-01",
+          "prompt": "What is the reason ___ the delay?",
+          "answer": "for",
+          "status": "review"
+        },
+        {
+          "id": "e01-02",
+          "category": "collocation",
+          "original": "underlying reason of",
+          "corrected": "underlying cause of",
+          "rule": "underlying reason도 가능하지만 원인에는 cause of가 자연스럽다.",
+          "writingId": "01-01",
+          "prompt": "We need to identify the underlying ___ of the issue.",
+          "answer": "cause",
+          "status": "review"
+        },
+        {
+          "id": "e01-03",
+          "category": "word choice",
+          "original": "economical limitation",
+          "corrected": "economic limitation",
+          "rule": "economic: 경제 관련 / economical: 절약형 / financial: 재정 관련",
+          "writingId": "01-02",
+          "prompt": "The country is facing an ___ crisis.",
+          "answer": "economic",
+          "status": "review"
+        },
+        {
+          "id": "e01-04",
+          "category": "articles",
+          "original": "there's limitation",
+          "corrected": "there is a limitation / there are limitations",
+          "rule": "가산명사 단수 앞 관사 또는 복수형",
+          "writingId": "01-02",
+          "prompt": "The model has several inherent ___. (limitation)",
+          "answer": "limitations",
+          "status": "review"
+        },
+        {
+          "id": "e01-05",
+          "category": "modals",
+          "original": "should've not overlook",
+          "corrected": "should not overlook",
+          "rule": "should not + 동사원형 / should not have + 과거분사",
+          "writingId": "01-04",
+          "prompt": "We should not ___ the consequences. (overlook)",
+          "answer": "overlook",
+          "status": "review"
+        },
+        {
+          "id": "e01-06",
+          "category": "word choice",
+          "original": "economic constraints",
+          "corrected": "financial constraints",
+          "rule": "economic도 가능하나 재정적 제약에는 financial이 더 정확",
+          "writingId": "01-04",
+          "prompt": "The project lacks funding and faces ___ constraints.",
+          "answer": "financial",
+          "status": "review"
+        },
+        {
+          "id": "e01-07",
+          "category": "spelling",
+          "original": "constriants",
+          "corrected": "constraints",
+          "rule": "constraint → constraints",
+          "writingId": "01-04",
+          "prompt": "Correct the spelling: constriants",
+          "answer": "constraints",
+          "status": "review"
+        },
+        {
+          "id": "e01-08",
+          "category": "agreement",
+          "original": "causes was",
+          "corrected": "causes were / causes derive",
+          "rule": "주어 causes는 복수. of 뒤 명사에 맞추지 않는다.",
+          "writingId": "01-05",
+          "prompt": "The underlying causes of the conflict ___ unclear. (be)",
+          "answer": "are",
+          "status": "review"
+        },
+        {
+          "id": "e01-09",
+          "category": "tense",
+          "original": "was derived from",
+          "corrected": "derive from",
+          "rule": "일반적 사실에는 현재형, 갈등은 stem from / be rooted in도 자연스럽다.",
+          "writingId": "01-05",
+          "prompt": "Many social problems ___ from inequality. (stem)",
+          "answer": "stem",
+          "status": "review"
+        },
+        {
+          "id": "e01-10",
+          "category": "collocation",
+          "original": "these underlying causes of the conflict",
+          "corrected": "the underlying causes of such conflicts",
+          "rule": "이러한 갈등 = such conflicts",
+          "writingId": "01-05",
+          "prompt": "Translate: 이러한 갈등",
+          "answer": "such conflicts",
+          "status": "review"
+        },
+        {
+          "id": "e01-11",
+          "category": "word form",
+          "original": "environment conservation",
+          "corrected": "environmental conservation",
+          "rule": "환경 보존에는 형용사 environmental이 자연스럽다.",
+          "writingId": "01-06",
+          "prompt": "We need stronger ___ regulations. (environment)",
+          "answer": "environmental",
+          "status": "review"
+        },
+        {
+          "id": "e01-12",
+          "category": "spelling",
+          "original": "enviorment",
+          "corrected": "environment",
+          "rule": "environment → environmental",
+          "writingId": "01-06",
+          "prompt": "Correct the spelling: enviorment",
+          "answer": "environment",
+          "status": "review"
+        }
+      ],
+      "quizzes": [
+        {
+          "prompt": "The proposal may not be financially ___.",
+          "options": [
+            "arbitrary",
+            "coherent",
+            "feasible",
+            "inherent"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "The researcher attempted to ___ conflicting interests.",
+          "options": [
+            "derive",
+            "reconcile",
+            "overlook",
+            "constrain"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "The study fails to ___ regional differences.",
+          "options": [
+            "account for",
+            "derive from",
+            "reconcile with",
+            "result from"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Which word is closest to intrinsic?",
+          "options": [
+            "substantial",
+            "arbitrary",
+            "inherent",
+            "coherent"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "The selection criteria appear to be ___ rather than based on objective evidence.",
+          "options": [
+            "feasible",
+            "arbitrary",
+            "substantial",
+            "coherent"
+          ],
+          "answer": 1
+        }
+      ],
+      "writingPrompts": [
+        "우리는 이 문제의 근본적인 원인을 이해해야 한다.",
+        "기술적으로 실현 가능하지만 경제적인 한계가 있다.",
+        "이 프로젝트는 서로 상충하는 두 가지 요구를 조화시키고자 한다.",
+        "이 프로젝트는 기술적으로 실현 가능하지만, 재정적 제약을 간과해서는 안 된다.",
+        "이러한 갈등의 근본적인 원인은 경제적 불평등에서 비롯된다.",
+        "우리는 환경 보존과 도시 개발 사이에서 균형점을 찾아야 한다."
+      ],
+      "sessions": [
+        {
+          "id": "01",
+          "score": 86
+        },
+        {
+          "id": "02",
+          "score": 81
+        }
+      ],
+      "recall": {
+        "known": 11,
+        "total": 12,
+        "missed": [
+          "reconcile"
+        ]
+      },
+      "note": "Scores are informal coaching assessments. Recall is self-reported. Quiz results are not available."
+    }
+  ]
+}
