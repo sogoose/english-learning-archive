@@ -733,6 +733,218 @@
           ]
         }
       ]
+    },
+    {
+      "day": 2,
+      "date": "2026-11-30",
+      "title": "Evidence, Assumptions & Judgement",
+      "vocabulary": [
+        {
+          "word": "assess",
+          "pos": "verb",
+          "meaning": "평가하다, 판단하다",
+          "collocation": "assess the impact / assess the feasibility of",
+          "example": "It is difficult to assess the long-term impact of the policy.",
+          "translation": "그 정책의 장기적인 영향을 평가하기는 어렵다.",
+          "nuance": "evaluate는 가치나 성과를 평가하는 느낌, assess는 상황이나 정도를 판단하는 데 자주 사용한다."
+        },
+        {
+          "word": "assumption",
+          "pos": "noun",
+          "meaning": "가정, 전제",
+          "collocation": "make an assumption / be based on an assumption",
+          "example": "The entire argument is based on a flawed assumption.",
+          "translation": "그 주장 전체는 잘못된 가정에 기반하고 있다.",
+          "nuance": "presumption은 충분한 증명 없이 사실이라고 여기는 전제에 가깝다."
+        },
+        {
+          "word": "justify",
+          "pos": "verb",
+          "meaning": "정당화하다, 타당한 근거를 제시하다",
+          "collocation": "justify a decision / justify the cost",
+          "example": "The potential benefits do not justify the enormous cost.",
+          "translation": "잠재적인 이점이 막대한 비용을 정당화하지는 못한다.",
+          "nuance": "explain은 설명하다, justify는 타당한 이유를 제시하다."
+        },
+        {
+          "word": "consequence",
+          "pos": "noun",
+          "meaning": "결과, 여파",
+          "collocation": "unintended consequences / consequences of",
+          "example": "Even well-intentioned policies can have unintended consequences.",
+          "translation": "좋은 의도로 만들어진 정책도 의도하지 않은 결과를 초래할 수 있다.",
+          "nuance": "result는 중립적인 결과, consequence는 행동에 따른 여파를 강조한다."
+        },
+        {
+          "word": "empirical",
+          "pos": "adjective",
+          "meaning": "경험적·실증적인",
+          "collocation": "empirical evidence / empirical research",
+          "example": "The hypothesis is not supported by sufficient empirical evidence.",
+          "translation": "그 가설은 충분한 실증적 증거로 뒷받침되지 않는다.",
+          "nuance": "experimental은 실험에 관한 것, empirical은 관찰이나 경험적 증거에 기반한 것을 포괄한다."
+        },
+        {
+          "word": "substantiate",
+          "pos": "verb",
+          "meaning": "근거를 들어 입증하다",
+          "collocation": "substantiate a claim / substantiate an argument",
+          "example": "Further research is needed to substantiate this claim.",
+          "translation": "이 주장을 뒷받침하기 위해 추가 연구가 필요하다.",
+          "nuance": "prove는 사실임을 증명하다, substantiate는 증거를 제공해 주장을 뒷받침하다."
+        },
+        {
+          "word": "undermine",
+          "pos": "verb",
+          "meaning": "약화시키다, 저해하다",
+          "collocation": "undermine credibility / undermine public trust",
+          "example": "A lack of transparency can undermine public trust.",
+          "translation": "투명성의 부족은 대중의 신뢰를 약화시킬 수 있다.",
+          "nuance": "weaken은 일반적인 약화, undermine은 기반이나 신뢰를 약화시키는 느낌이다."
+        },
+        {
+          "word": "mitigate",
+          "pos": "verb",
+          "meaning": "완화하다, 경감하다",
+          "collocation": "mitigate risks / mitigate adverse effects",
+          "example": "The proposed measures aim to mitigate the effects of climate change.",
+          "translation": "제안된 조치들은 기후변화의 영향을 완화하는 것을 목표로 한다.",
+          "nuance": "prevent는 발생을 막다, mitigate는 부정적인 영향의 정도를 줄이다."
+        },
+        {
+          "word": "discrepancy",
+          "pos": "noun",
+          "meaning": "불일치, 차이",
+          "collocation": "a discrepancy between A and B",
+          "example": "There is a significant discrepancy between the predicted and actual results.",
+          "translation": "예측된 결과와 실제 결과 사이에는 상당한 불일치가 있다.",
+          "nuance": "difference는 일반적인 차이, discrepancy는 일치해야 할 것들이 불일치하는 상황이다."
+        },
+        {
+          "word": "acknowledge",
+          "pos": "verb",
+          "meaning": "인정하다, 인지하다",
+          "collocation": "acknowledge the limitations / acknowledge that",
+          "example": "We must acknowledge the inherent limitations of this approach.",
+          "translation": "우리는 이 접근법에 내재된 한계를 인정해야 한다.",
+          "nuance": "admit은 불편한 사실이나 잘못을 인정하는 느낌, acknowledge는 보다 중립적일 수 있다."
+        },
+        {
+          "word": "corroborate",
+          "pos": "verb",
+          "meaning": "추가 증거로 뒷받침하다",
+          "collocation": "corroborate findings / corroborate an account",
+          "example": "Independent studies have corroborated the initial findings.",
+          "translation": "독립적인 연구들이 초기 연구 결과를 뒷받침했다.",
+          "nuance": "substantiate는 주장을 증거로 뒷받침하고, corroborate는 별도의 증거가 기존 결과나 진술을 뒷받침한다."
+        },
+        {
+          "word": "confound",
+          "pos": "verb",
+          "meaning": "혼란스럽게 하다, 분석을 교란하다",
+          "collocation": "confounding factors / confound the results",
+          "example": "Socioeconomic factors may confound the relationship between education and health.",
+          "translation": "사회경제적 요인들이 교육과 건강 사이의 관계를 분석하는 데 교란 요인으로 작용할 수 있다.",
+          "nuance": "distort는 왜곡하다, confound는 관계를 정확히 해석하기 어렵게 만들다."
+        }
+      ],
+      "writingPrompts": [
+        "우리는 충분한 실증적 증거 없이 그 결정을 정당화해서는 안 된다.",
+        "이 연구는 흥미로운 결과를 제시하지만, 우리는 그 연구에 내재된 한계를 인정해야 한다.",
+        "우리가 직면한 문제들의 근본적인 원인은 여전히 명확하지 않다.",
+        "우리는 재정적 제약이 우리의 창의성을 제한하도록 내버려 두어서는 안 된다.",
+        "우리는 그 정책의 의도하지 않은 결과를 간과하지 말았어야 했다.",
+        "예측된 결과와 실제 결과 사이의 불일치는 우리의 초기 가정이 잘못되었을 가능성을 시사한다."
+      ],
+      "quizzes": [
+        {
+          "prompt": "The researchers were unable to _____ their claims with empirical evidence.",
+          "options": [
+            "undermine",
+            "substantiate",
+            "mitigate",
+            "confound"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "There is _____ considerable discrepancy between the two reports.",
+          "options": [
+            "a",
+            "an",
+            "many",
+            "several"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The long-term consequences of these decisions _____ difficult to predict.",
+          "options": [
+            "is",
+            "has",
+            "are",
+            "being"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "The government introduced new measures to _____ the negative effects of inflation.",
+          "options": [
+            "mitigate",
+            "corroborate",
+            "assume",
+            "justify"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The conclusions of the study are based _____ several untested assumptions.",
+          "options": [
+            "in",
+            "from",
+            "to",
+            "on"
+          ],
+          "answer": 3
+        }
+      ],
+      "writing": [],
+      "errors": [],
+      "sessions": [],
+      "reviewPrompts": [
+        {
+          "prompt": "organize A ___ B",
+          "answers": [
+            "into"
+          ]
+        },
+        {
+          "prompt": "Financial constraints should not ___ our creativity.",
+          "answers": [
+            "constrain"
+          ]
+        },
+        {
+          "prompt": "The underlying causes of the problem ___ unclear.",
+          "answers": [
+            "are"
+          ]
+        },
+        {
+          "prompt": "We should not have ___ the consequences.",
+          "answers": [
+            "overlooked"
+          ]
+        },
+        {
+          "prompt": "She presented ___ coherent argument.",
+          "answers": [
+            "a"
+          ]
+        }
+      ],
+      "freeWritingPrompt": "Should decisions always be based on empirical evidence rather than personal intuition?",
+      "note": "Day 02 worksheet from the morning scheduled lesson. No submitted answers or scores recorded."
     }
   ]
 }
