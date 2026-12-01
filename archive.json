@@ -945,6 +945,185 @@
       ],
       "freeWritingPrompt": "Should decisions always be based on empirical evidence rather than personal intuition?",
       "note": "Day 02 worksheet from the morning scheduled lesson. No submitted answers or scores recorded."
+    },
+    {
+      "day": 3,
+      "date": "2026-12-01",
+      "title": "Resources, Inequality & Social Change",
+      "vocabulary": [
+        {
+          "word": "allocate",
+          "pos": "verb",
+          "meaning": "배분하다, 할당하다",
+          "collocation": "allocate resources to / allocate funds for",
+          "example": "The council allocated more funds to public transport.",
+          "translation": "시의회는 대중교통에 더 많은 자금을 배정했다.",
+          "nuance": "assign은 업무나 역할을 맡기다, allocate는 한정된 자원을 배분하다."
+        },
+        {
+          "word": "retain",
+          "pos": "verb",
+          "meaning": "유지하다, 보유하다",
+          "collocation": "retain control / retain information",
+          "example": "The city managed to retain its cultural identity.",
+          "translation": "그 도시는 문화적 정체성을 유지할 수 있었다.",
+          "nuance": "maintain은 상태를 지속적으로 유지하다, retain은 잃지 않고 보유하다."
+        },
+        {
+          "word": "explicit",
+          "pos": "adjective",
+          "meaning": "명시적인, 분명한",
+          "collocation": "explicit instructions / make something explicit",
+          "example": "The agreement makes each party's responsibilities explicit.",
+          "translation": "그 협약은 각 당사자의 책임을 명확히 규정한다.",
+          "nuance": "clear는 일반적으로 명확한, explicit은 직접 명시된."
+        },
+        {
+          "word": "facilitate",
+          "pos": "verb",
+          "meaning": "촉진하다, 용이하게 하다",
+          "collocation": "facilitate access to / facilitate cooperation",
+          "example": "Digital platforms can facilitate access to education.",
+          "translation": "디지털 플랫폼은 교육에 대한 접근을 용이하게 할 수 있다.",
+          "nuance": "enable은 가능하게 하다, facilitate는 더 쉽게 하다."
+        },
+        {
+          "word": "disproportionate",
+          "pos": "adjective",
+          "meaning": "불균형한, 비례하지 않는",
+          "collocation": "a disproportionate burden / disproportionate impact on",
+          "example": "Rising prices place a disproportionate burden on low-income households.",
+          "translation": "물가 상승은 저소득 가구에 불균형하게 큰 부담을 준다.",
+          "nuance": "unequal은 불평등한, disproportionate는 적절한 비율을 벗어난."
+        },
+        {
+          "word": "incentive",
+          "pos": "noun",
+          "meaning": "유인책, 동기",
+          "collocation": "provide an incentive for / an incentive to do",
+          "example": "Tax reductions may provide an incentive for investment.",
+          "translation": "세금 감면은 투자를 유도하는 요인이 될 수 있다.",
+          "nuance": "motivation은 내적 동기도 포함하고 incentive는 행동을 유도하는 보상이나 조건을 강조한다."
+        },
+        {
+          "word": "exacerbate",
+          "pos": "verb",
+          "meaning": "악화시키다",
+          "collocation": "exacerbate inequality / exacerbate tensions",
+          "example": "Poorly designed policies can exacerbate existing inequalities.",
+          "translation": "잘못 설계된 정책은 기존 불평등을 악화시킬 수 있다.",
+          "nuance": "worsen과 유사하지만 exacerbate는 기존 문제를 더 심각하게 만드는 격식체다."
+        },
+        {
+          "word": "prevalent",
+          "pos": "adjective",
+          "meaning": "널리 퍼진, 만연한",
+          "collocation": "prevalent among / prevalent in",
+          "example": "This misconception is prevalent among young adults.",
+          "translation": "이 오해는 젊은 성인들 사이에 널리 퍼져 있다.",
+          "nuance": "common은 흔한, prevalent는 특정 집단이나 환경에서 널리 나타나는."
+        },
+        {
+          "word": "contingent",
+          "pos": "adjective",
+          "meaning": "~에 달려 있는, 조건부의",
+          "collocation": "be contingent on",
+          "example": "The success of the initiative is contingent on public support.",
+          "translation": "그 계획의 성공은 대중의 지지에 달려 있다.",
+          "nuance": "dependent on과 유사하지만 contingent on은 특정 조건의 충족 여부를 강조한다."
+        },
+        {
+          "word": "trade-off",
+          "pos": "noun",
+          "meaning": "상충 관계, 절충",
+          "collocation": "a trade-off between A and B",
+          "example": "There is often a trade-off between efficiency and flexibility.",
+          "translation": "효율성과 유연성 사이에는 흔히 상충 관계가 있다.",
+          "nuance": "compromise는 타협 자체, trade-off는 한 가지를 얻기 위해 다른 것을 희생하는 관계."
+        },
+        {
+          "word": "entrench",
+          "pos": "verb",
+          "meaning": "고착시키다",
+          "collocation": "entrench inequality / deeply entrenched beliefs",
+          "example": "Unequal access to education can entrench social divisions.",
+          "translation": "불평등한 교육 접근성은 사회적 분열을 고착시킬 수 있다.",
+          "nuance": "reinforce는 강화하다, entrench는 바꾸기 어려울 정도로 뿌리내리게 하다."
+        },
+        {
+          "word": "obviate",
+          "pos": "verb",
+          "meaning": "필요성을 없애다",
+          "collocation": "obviate the need for",
+          "example": "Better coordination could obviate the need for additional meetings.",
+          "translation": "더 나은 조율은 추가 회의의 필요성을 없앨 수 있다.",
+          "nuance": "avoid는 피하다, obviate는 원인을 해결해 필요 자체를 없애다."
+        }
+      ],
+      "quizzes": [
+        {
+          "prompt": "The success of the programme is contingent _____ adequate funding.",
+          "options": [
+            "to",
+            "on",
+            "for",
+            "with"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "There is _____ significant trade-off between speed and accuracy.",
+          "options": [
+            "a",
+            "an",
+            "many",
+            "several"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The new measures could _____ existing social inequalities.",
+          "options": [
+            "exacerbation",
+            "exacerbating",
+            "exacerbate",
+            "exacerbated"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "The reasons for the decline in public trust _____ complex.",
+          "options": [
+            "is",
+            "has",
+            "are",
+            "being"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "Better communication could _____ the need for repeated meetings.",
+          "options": [
+            "retain",
+            "allocate",
+            "entrench",
+            "obviate"
+          ],
+          "answer": 3
+        }
+      ],
+      "writingPrompts": [
+        "정부는 교육에 더 많은 자원을 배분함으로써 기존의 사회적 불평등을 완화할 수 있다.",
+        "그 정책의 성공은 대중의 지지에 달려 있지만, 그 정책은 저소득 가구에 불균형하게 큰 부담을 줄 수도 있다.",
+        "대중의 신뢰가 감소한 이유는 복잡하며, 우리는 그 원인들을 간과해서는 안 된다.",
+        "효율성과 창의성 사이에는 상충 관계가 있지만, 재정적 제약이 우리의 창의성을 제한해서는 안 된다.",
+        "우리는 그 정책이 기존의 불평등을 고착시킬 가능성을 간과하지 말았어야 했다.",
+        "기술 발전은 반드시 추가적인 규제의 필요성을 없애는 것은 아니다."
+      ],
+      "writing": [],
+      "errors": [],
+      "sessions": [],
+      "note": "Core writing prompts 1–3; optional prompts 4–6. No submissions or scores recorded."
     }
   ]
 }
