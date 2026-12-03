@@ -1315,6 +1315,196 @@
       "errors": [],
       "sessions": [],
       "note": "Core writing 1–3; optional 4–6. Levels are approximate study targets. No unverified results."
+    },
+    {
+      "day": 5,
+      "date": "2026-12-03",
+      "title": "Evidence, Reasoning & Scientific Uncertainty",
+      "vocabulary": [
+        {
+          "word": "emerge",
+          "pos": "verb",
+          "level": "B2",
+          "meaning": "나타나다, 드러나다",
+          "collocation": "emerge from / emerge as",
+          "example": "New patterns emerged from the survey.",
+          "translation": "설문조사에서 새로운 패턴이 드러났다.",
+          "nuance": "appear는 나타나다 일반, emerge는 점차 드러나다."
+        },
+        {
+          "word": "reliable",
+          "pos": "adjective",
+          "level": "B2",
+          "meaning": "신뢰할 수 있는",
+          "collocation": "reliable source / reliable data",
+          "example": "Reliable data are essential for informed decisions.",
+          "translation": "신뢰할 수 있는 데이터는 충분한 정보에 기반한 결정에 필수적이다.",
+          "nuance": "accurate는 정확한, reliable은 일관되게 믿을 수 있는."
+        },
+        {
+          "word": "contradict",
+          "pos": "verb",
+          "level": "B2",
+          "meaning": "모순되다, 반박하다",
+          "collocation": "contradict a claim",
+          "example": "The latest findings contradict the original hypothesis.",
+          "translation": "최신 연구 결과는 기존 가설과 모순된다.",
+          "nuance": "oppose는 반대하다, contradict는 내용이 양립하지 않거나 반박하다."
+        },
+        {
+          "word": "outcome",
+          "pos": "noun",
+          "level": "B2",
+          "meaning": "결과",
+          "collocation": "desired outcome / outcome of",
+          "example": "The outcome of the trial remains uncertain.",
+          "translation": "시험의 결과는 여전히 불확실하다.",
+          "nuance": "result는 일반적 결과, outcome은 과정이나 개입의 최종 결과."
+        },
+        {
+          "word": "infer",
+          "pos": "verb",
+          "level": "C1",
+          "meaning": "추론하다",
+          "collocation": "infer A from B",
+          "example": "We cannot infer causation from correlation alone.",
+          "translation": "상관관계만으로 인과관계를 추론할 수 없다.",
+          "nuance": "deduce는 논리적 도출, infer는 증거에 근거한 추론."
+        },
+        {
+          "word": "scrutinise",
+          "pos": "verb",
+          "level": "C1",
+          "meaning": "면밀히 검토하다",
+          "collocation": "scrutinise the evidence",
+          "example": "Independent experts scrutinised the methodology.",
+          "translation": "독립 전문가들이 연구 방법을 면밀히 검토했다.",
+          "nuance": "examine보다 세밀하고 비판적인 검토."
+        },
+        {
+          "word": "plausible",
+          "pos": "adjective",
+          "level": "C1",
+          "meaning": "그럴듯한, 타당해 보이는",
+          "collocation": "a plausible explanation",
+          "example": "The researchers offered a plausible explanation for the anomaly.",
+          "translation": "연구자들은 이상 현상에 대해 그럴듯한 설명을 제시했다.",
+          "nuance": "credible은 신뢰할 만한, plausible은 사실일 법한."
+        },
+        {
+          "word": "robust",
+          "pos": "adjective",
+          "level": "C1",
+          "meaning": "견고한, 신뢰성이 높은",
+          "collocation": "robust evidence / robust methodology",
+          "example": "The conclusion requires more robust evidence.",
+          "translation": "그 결론에는 더 견고한 증거가 필요하다.",
+          "nuance": "strong보다 조건 변화에도 잘 유지되는 견고함을 강조."
+        },
+        {
+          "word": "tentative",
+          "pos": "adjective",
+          "level": "C1",
+          "meaning": "잠정적인, 확정되지 않은",
+          "collocation": "a tentative conclusion",
+          "example": "The team reached a tentative conclusion.",
+          "translation": "연구팀은 잠정적인 결론에 도달했다.",
+          "nuance": "preliminary는 초기 단계, tentative는 수정될 가능성을 강조."
+        },
+        {
+          "word": "refute",
+          "pos": "verb",
+          "level": "C1",
+          "meaning": "틀렸음을 입증하다",
+          "collocation": "refute an argument",
+          "example": "The experiment failed to refute the hypothesis.",
+          "translation": "그 실험은 가설이 틀렸음을 입증하지 못했다.",
+          "nuance": "reject는 받아들이지 않다, refute는 근거로 반박하다."
+        },
+        {
+          "word": "cogent",
+          "pos": "adjective",
+          "level": "C2",
+          "meaning": "논리적이고 설득력 있는",
+          "collocation": "a cogent argument",
+          "example": "She presented a cogent argument for reform.",
+          "translation": "그녀는 개혁을 지지하는 논리적이고 설득력 있는 주장을 제시했다.",
+          "nuance": "coherent는 일관된, cogent는 논리적으로 설득력 있는."
+        },
+        {
+          "word": "equivocal",
+          "pos": "adjective",
+          "level": "C2",
+          "meaning": "모호한, 명확한 결론을 내리기 어려운",
+          "collocation": "equivocal findings",
+          "example": "The evidence remains equivocal despite repeated trials.",
+          "translation": "반복된 실험에도 증거는 여전히 명확한 결론을 뒷받침하지 못한다.",
+          "nuance": "ambiguous는 여러 해석이 가능한, equivocal은 판단이 불분명한."
+        }
+      ],
+      "quizzes": [
+        {
+          "prompt": "It is difficult to infer causation _____ observational data alone.",
+          "options": [
+            "to",
+            "from",
+            "with",
+            "for"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "The scientist proposed _____ plausible explanation for the discrepancy.",
+          "options": [
+            "an",
+            "many",
+            "a",
+            "several"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "The underlying causes of the unexpected outcomes _____ unclear.",
+          "options": [
+            "is",
+            "has",
+            "being",
+            "are"
+          ],
+          "answer": 3
+        },
+        {
+          "prompt": "We should not have _____ the environmental risks.",
+          "options": [
+            "overlooked",
+            "overlook",
+            "overlooking",
+            "overlooks"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The team needs more evidence before it can _____ the claim that the treatment is ineffective.",
+          "options": [
+            "refutation",
+            "refute",
+            "refuted",
+            "refuting"
+          ],
+          "answer": 1
+        }
+      ],
+      "writingPrompts": [
+        "우리는 제한적인 증거만으로 인과관계를 추론해서는 안 된다.",
+        "그 연구는 그럴듯한 설명을 제시하지만, 그 결론은 여전히 잠정적이다.",
+        "재정적 제약 때문에 우리는 그 결정의 장기적인 환경적 영향을 간과하지 말았어야 했다.",
+        "연구 결과가 기존 가설과 모순된다면 우리는 연구 방법을 면밀히 검토해야 한다.",
+        "논리적이고 설득력 있는 주장이 반드시 신뢰할 수 있는 증거에 기반하는 것은 아니다."
+      ],
+      "writing": [],
+      "errors": [],
+      "sessions": [],
+      "note": "Core writing 1–3; optional 4–5. Approximate study levels B2 4, C1 6, C2 2. No unverified results."
     }
   ]
 }
